@@ -6,16 +6,17 @@ FORCE-RISCV is an open-source RISCV Instruction Stream Generator (ISG), a powerf
 developed and released by IC-Lab of Futurewei Technologies, contributed to the OpenHW Group under Apache 2.0 license.
 
 The FORCE-RISCV Instruction Stream Generator (ISG)：
-* Supports 64-bit version of RISC-V with RV64I, M, A, Zicsr, F, D, C extensions, Machine, Supervisor, User modes
+* Supports 64-bit version of RISC-V with RV64I, M, A, Zicsr, F, D, C extensions, Machine, Supervisor, User modes.
 * Supports dynamic ISS interaction, dynamic Virtual Memory management, loops, configurable state transition.
-* It has powerful and extensible Python scriptable API based test template writing framework. 
-* Supports Vector extension V0.9
+* It has powerful and extensible Python scriptable API based test template writing framework.
+* Supports Vector extension V0.9.
 * Supports full paging exception control.
 * Future release will include but not limited to advanced memory sub-system verification features, advanced resource dependency, and 32-bit version of RISC-V.
 
 ## Getting Started
 
 FORCE-RISCV is available for download at https://github.com/openhwgroup/force-riscv
+
 Simply download and start using.  Following is a sample bash script to download and compile the tool:
 
 <pre>
