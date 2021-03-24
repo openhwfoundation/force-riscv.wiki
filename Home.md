@@ -22,8 +22,14 @@ Simply download and start using.  Following is a sample bash script to download 
 <pre>
 #!/bin/bash
 
+####################
+# Download the force-riscv source
+####################
 git clone https://github.com/openhwgroup/force-riscv
 
+####################
+# Build the force-riscv executable
+####################
 export FORCE_CC=/usr/bin/g++
 export FORCE_PYTHON_VER=3.6
 export FORCE_PYTHON_LIB=/usr/lib/x86_64-linux-gnu/
@@ -33,14 +39,23 @@ cd force-riscv
 make |& tee make.log
 make tests |& tee make_tests.log
 
-# Run example test generation
+####################
+# Run examples test generation
+####################
 fpath=`pwd`
 export FORCE_PATH=${fpath}
 
+# Run example rv64 test generation
 cd ..
-mkdir riscv_tests
-cd riscv_tests
-$FORCE_PATH/utils/regression/master_run.py -f $FORCE_PATH/examples/riscv/_def_fctrl.py -c $FORCE_PATH/utils/regression/config/_def_riscv_fcfg.py -k all
+mkdir tests_rv64
+cd tests_rv64
+$FORCE_PATH/utils/regression/master_run.py -f $FORCE_PATH/examples/riscv/_def_fctrl.py -c $FORCE_PATH/utils/regression/config/_riscv_rv64_fcfg.py -k all
+
+# Run example rv32 test generation
+cd ..
+mkdir tests_rv32
+cd tests_rv32
+$FORCE_PATH/utils/regression/master_run.py -f $FORCE_PATH/examples/riscv/_def_fctrl.py -c $FORCE_PATH/utils/regression/config/_riscv_rv32_fcfg.py -k all
 
 </pre>
 
