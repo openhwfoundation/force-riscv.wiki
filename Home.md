@@ -49,13 +49,13 @@ export FORCE_PATH=${fpath}
 cd ..
 mkdir tests_rv64
 cd tests_rv64
-$FORCE_PATH/utils/regression/master_run.py -f $FORCE_PATH/examples/riscv/_def_fctrl.py -c $FORCE_PATH/utils/regression/config/_riscv_rv64_fcfg.py -k all
+$FORCE_PATH/utils/regression/master_run.py -f $FORCE_PATH/tests/riscv/_def_fctrl.py -c $FORCE_PATH/utils/regression/config/_riscv_rv64_fcfg.py -k all
 
 # Run example rv32 test generation
 cd ..
 mkdir tests_rv32
 cd tests_rv32
-$FORCE_PATH/utils/regression/master_run.py -f $FORCE_PATH/examples/riscv/_def_fctrl.py -c $FORCE_PATH/utils/regression/config/_riscv_rv32_fcfg.py -k all
+$FORCE_PATH/utils/regression/master_run.py -f $FORCE_PATH/tests/riscv/_rv32_fctrl.py -c $FORCE_PATH/utils/regression/config/_riscv_rv32_fcfg.py -k all
 
 </pre>
 
