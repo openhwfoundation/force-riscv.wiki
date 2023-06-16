@@ -60,3 +60,12 @@ $FORCE_PATH/utils/regression/master_run.py -f $FORCE_PATH/tests/riscv/_rv32_fctr
 
 </pre>
 
+## Welcome to join openhw FORCE-RISCV VTG to track further developement of FORCE-RISCV
+Follow the steps to reigister eclipse account:
+https://www.openhwgroup.org/register/
+
+Then join FORCE-RISCV VTG mattermost, which is openhw's official instant message communication tool:
+https://mattermost.openhwgroup.org/all-users/channels/vtg-force-riscv#
+
+Stage2 development of FORCE-RISCV will be tracked in FORCE-RISCV VTG mattermost.
+Welcome to join.
